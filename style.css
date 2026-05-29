@@ -1,0 +1,258 @@
+*{
+    margin: 0;
+}
+#cima{
+
+    list-style-type: none; 
+    font-weight: bold;
+    font-size: 40px;  
+    
+      
+}
+#meio{
+    position: relative;
+    top: 50px;
+    list-style-type: none; 
+    font-size: 20px;
+    margin-bottom: 20px;
+    li{ margin-bottom: 15px;}
+  
+
+    
+    
+}
+#baixo{
+    list-style-type: none; 
+    font-size: 25px; 
+    font-weight: bold;
+    position: relative;
+    top: 380px;
+    input{
+        width: 230px;
+        height: 35px;
+        font-size: 17px;
+    }
+   
+}
+
+#baixo img{
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    left: 300px;
+    top: 40px;
+}
+#perfil{
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: relative;
+    margin-top: 13%;
+}
+body{
+    display: flex;
+}
+header{
+    height: 100vh;
+    width: 22%;
+   position: sticky;
+   top: 0;
+   left: 0;
+   text-align: center;
+  position: fixed;
+   background-color: #eee9e9;
+   margin: 0;
+
+   
+}
+section{
+    width: 39%;
+    
+}
+#imagem1{
+    height: 963px;
+    width: 680px;
+  
+}
+a{
+    text-decoration: none;
+    color: black;
+   
+}
+h1{
+    font-size: 24px;
+    color: #7c7c7c;
+    font-weight: 400;
+    margin-bottom: 3%;
+}
+h2{
+    color: black;
+    letter-spacing: 1px;
+    font-weight: 900;
+    font-size: 50px;
+    margin-bottom: 3%;
+}
+p{
+    font-size: 24px;
+    color: #7c7c7c;
+    font-weight: 400;
+}
+#terceira{
+  
+    width: 39%;
+    display: flex; 
+    flex-direction: column;
+    height: 100vh;
+    justify-content: center;
+    padding-left: 30px;
+    
+}
+#assinatura{
+    display: flex;
+    flex-direction: column;
+    
+    font-family: "Herr Von Muellerhoff", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    color: black;
+      
+}
+.palavra-fundo{
+    z-index: -1;
+    display: flex;
+    font-size: 100px;
+    color: #ededed;;
+   flex-direction: column;
+   
+}
+#dourado{
+    color:#ccb78f; ;
+}
+#twiter{
+    height:50px ;
+    width: 50px;
+    position: relative;
+    top: 40px;
+}
+#fecebook{
+    position: relative;
+    height: 50px;
+    width: 50px;
+    right: -10px;
+    top: 40px;
+}
+#insta{
+    position: relative;
+    height: 50px;
+    width: 50px;
+    top: 40px;
+    right: -20px;
+}
+#follow{
+    color: black;
+    font-size: 20px;
+    text-align: center;
+   margin-top: 3%;
+
+    
+}
+.instagram{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: center;
+    width: 100%;
+
+}
+.imagens2{
+    display: flex;
+    flex-direction: row;
+   justify-content: center;
+}
+
+#direita-cima {display: flex;}
+
+#ft1{
+    width: 179px;
+    height: 190px;
+    object-fit: cover;
+}
+footer{
+    background-color: #242423;
+    height: 30%;
+}
+main{
+    margin-left: 420px;
+}
+.caixaa{
+    display: flex;
+    img{
+        width: 100px;
+        height: 100px; 
+        object-fit: cover;
+    }
+}
+.caixab{
+    display: flex;
+    img{
+        width: 100px;
+        height: 100px; 
+        object-fit: cover;
+    }
+}
+.recent{
+    h3{
+        color: white;
+        margin-bottom: 40px;
+        font-size: 20px;
+        font-weight: 600;
+        letter-spacing: 3px;
+    }
+    p{
+        color: gray;
+        font-size: 17px;
+        margin-top: 80px;
+    }
+    margin-left: 200px;
+    margin-top: 50px;
+    padding-top: 100px;
+}
+.archives{
+    h1{
+        color: white;
+        margin-bottom: 40px;
+        font-size: 20px;
+        font-weight: 600;
+        letter-spacing: 3px;
+    }
+    p{
+        color: gray;
+        font-size: 17px;
+        margin-top: 20px;
+    }
+    margin-left: 560px;
+    margin-top: -465px;
+    padding-top: 100px;
+}
+.perguntas{
+    h1{
+        color: white;
+        margin-bottom: 40px;
+        font-size: 20px;
+        font-weight: 600;
+        letter-spacing: 3px;
+    }
+    p{
+        color: white;
+        font-size: 17px;
+        margin-top: 20px;
+    }
+    .end{
+        color: gray;
+    }
+    margin-left: 780px;
+    margin-top: -345px;
+    padding-top: 100px
+}
